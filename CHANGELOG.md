@@ -1,8 +1,24 @@
 # Change Log
 All notable changes to this project will be documented in this file (focus on change done on pixL-master branch).
 
-## [pixL-master] - 2026-XX-XX
-- stop to be based from a specific buidroot version now ! master branch is "pixL-master"
+## [pixL-master] - 2026-12-05
+- update:
+	- to build with linux 6.18.16 + all bumps associated
+		- significant bumps:
+			- Vulkan bump to 1.4.328
+			- Mesa3D bump to 25.3.6
+			- qt6 6.6.1 to 6.10.1
+			- cmake bump to 3.30.5 (ccache to 4.10.2)
+			- ffmpeg bump to 7.1.1
+			- pulseaudio bump to 17.0
+			- mdadm bump to 4.3
+
+## [pixL-master] - 2026-07-27
+  Important: Stop to be based from a specific buidroot version now ! master branch is "pixL-master"
+
+- fixes:
+	- remove wrong/unused parts for vulkan-tools
+	- add host lidrm as expected by mesa3d now to build
 - update:
 	- use vulkan v1.3.297 version to match better with Mesa3D 24.2.1
 	- bump spirv-llvm-translator to v18.1.0 (need v18.X.X to match with LLVM)
@@ -11,17 +27,6 @@ All notable changes to this project will be documented in this file (focus on ch
 	- add host lidrm as expected by mesa3d now to build
 	- update Mesa3D version from 24.0.9 to 24.2.1
 	- add QT5 quick 3D package for QT 5.15.14
-
-## [pixl-2023.08.2-base] - 2025-XX-XX
-- fixes:
-	- remove wrong/unused parts for vulkan-tools
-	- add host lidrm as expected by mesa3d now to build
-- update:
-	- update to vulkan v1.3.297 version to match better with Mesa3D 24.2.1
-	- bump spirv-llvm-translator to v18.1.0 (need v18.X.X to match with LLVM)
-	- bump llvm-project to 18.1.2 as expected ny mesa3d now to build
-	- bump wayland-protocols to v1.36 to be upper than v1.34
-	- bump mesa3d from 24.0.9 to 24.2.1
 
 ## [pixl-2023.08.2-base] - 2025-05-07
 - update:
