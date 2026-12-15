@@ -28,13 +28,11 @@ HOST_PYTHON_LXML_DEPENDENCIES = host-libxml2 host-libxslt host-zlib
 # python-lxml needs these scripts in order to properly detect libxml2 and
 # libxslt compiler and linker flags
 PYTHON_LXML_BUILD_OPTS = \
-	--skip-dependency-check \
-	-C--build-option=--with-xslt-config=$(STAGING_DIR)/usr/bin/xslt-config \
-	-C--build-option=--with-xml2-config=$(STAGING_DIR)/usr/bin/xml2-config
+	--with-xslt-config=$(STAGING_DIR)/usr/bin/xslt-config \
+	--with-xml2-config=$(STAGING_DIR)/usr/bin/xml2-config
 HOST_PYTHON_LXML_BUILD_OPTS = \
-	--skip-dependency-check \
-	-C--build-option=--with-xslt-config=$(HOST_DIR)/bin/xslt-config \
-	-C--build-option=--with-xml2-config=$(HOST_DIR)/bin/xml2-config
+	--with-xslt-config=$(HOST_DIR)/bin/xslt-config \
+	--with-xml2-config=$(HOST_DIR)/bin/xml2-config
 
 $(eval $(python-package))
 $(eval $(host-python-package))
