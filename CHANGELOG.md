@@ -1,6 +1,22 @@
 # Change Log
 All notable changes to this project will be documented in this file (focus on change done on pixL-master branch).
 
+## [pixL-master] - 2026-12-24
+- update:
+	- for wal/proton/python:
+		- significant bumps:
+			- bump rust from 1.71.1 to 1.95.0
+			- bump python from 3.11.6 to 3.12.8 for last GE-Proton version
+			- fixes for avahi package
+			- bump to kmod 31
+			- bump to jack2 1.9.22
+			- bump python-lxml to 5.3.0
+			- bump lxml2 to 2.15.1
+			- bump libxslt to 1.1.42
+			- fix bump to python 5.3.0
+			- remove obsolete python-pygame
+			- fix for libxml2 2.15.1
+
 ## [pixL-master] - 2026-12-05
 - update:
 	- to build with linux 6.18.16 + all bumps associated
